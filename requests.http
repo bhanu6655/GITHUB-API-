@@ -1,0 +1,24 @@
+### Check API Health
+GET http://localhost:3000/health
+
+###
+
+### Analyze and Save a GitHub Profile
+POST http://localhost:3000/api/profiles/analyze/bhanu6655
+Content-Type: application/json
+
+###
+
+### Analyze another GitHub Profile (You can change 'bhanu6655' to any username)
+POST http://localhost:3000/api/profiles/analyze/Saiprakassh
+Content-Type: application/json
+
+###
+
+### Get all saved profiles from the database
+GET http://localhost:3000/api/profiles
+
+###
+
+### Get a specific profile by username from the database
+GET http://localhost:3000/api/profiles/octocat
